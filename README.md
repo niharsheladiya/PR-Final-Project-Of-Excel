@@ -42,7 +42,7 @@ Just like Project 2 (*Analyser*), this workbook avoids confusing VBA macros and 
 
 > **Want to see the Data Intelligence Dashboard in action?** Watch the complete walkthrough below:
 >
-> 🔗 **Video Demo Link:** [Insert Your Video Demo Link Here](https://your-video-link-here.com)
+> 🔗 **Video Demo Link:** [Insert Your Video Demo Link Here](https://drive.google.com/file/d/1kGCpf1fKvHjaWV6KW-lov_12FOqarS4j/view?usp=sharing)
 >
 
 
